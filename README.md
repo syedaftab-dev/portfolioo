@@ -1,5 +1,5 @@
-# 👋 Hi, I'm Syed Aftab
 
+# 👋 Hi, I'm Syed Aftab
 > **Full Stack Developer | AI Systems & LLMOps | Building Scalable Web & AI Solutions**
 
 📍 **Location:** Kalaburagi, Karnataka, India  
@@ -18,7 +18,7 @@ I craft robust, real-time applications and enterprise-grade AI systems using mod
 | :--- | :--- |
 | **Languages** | `C++` `JavaScript` `TypeScript` `Python` `SQL` `HTML5` `CSS3` |
 | **Frontend** | `Next.js (16)` `React.js (19)` `Redux` `Tailwind CSS` `WebSockets` |
-| **Backend** | `Node.js` `Express.js` `FastAPI` `REST APIs` `WebSockets` |
+| **Backend** | `Node.js` `Express.js` `FastAPI` `REST APIs` |
 | **Databases** | `PostgreSQL` `MongoDB` `Redis` `Supabase` `Qdrant (Vector DB)` |
 | **AI / LLM** | `LangGraph` `LangChain` `Advanced RAG` `NeMo Guardrails` `Gemini Embeddings` `Groq AI` |
 | **LLMOps & Eval**| `LangSmith` `LiteLLM` `RAGAS Evaluation` `Langfuse` `Portkey Gateway` |
@@ -36,6 +36,13 @@ I craft robust, real-time applications and enterprise-grade AI systems using mod
 - 📊 Full observability and trace nesting via **LangSmith** and **Pydantic Logfire**, with an automated 6-metric **RAGAS** evaluation suite.
 > [View on GitHub](https://github.com/syedaftab-dev/tessera-rag) | [Live Demo](https://tessera.streamlit.app/)
 
+### 🩺 **SkinHealth AI** – AI Skin Diagnosis & Clinic Portal
+*Stack: React 19, FastAPI, PyTorch (timm), MongoDB, Tailwind CSS*
+- 🔬 Built a deep learning skin lesion classification platform with **PyTorch** and **FastAPI** for real-time diagnosis.
+- 🏥 Designed comprehensive portals for clients, doctors, and clinic administrators with **React 19**.
+- 📡 Developed high-throughput REST APIs handling asynchronous image processing and diagnostic records.
+> [View on GitHub](https://github.com/syedaftab-dev/Skin-health-AI)
+
 ### ⚽ **Sportz** – Real-Time Sports Analytics Dashboard
 *Stack: React, Node.js, PostgreSQL, Redis, WebSockets, Groq AI*
 - 🏆 Engineered a full-stack platform handling **4 major sports & 8 international leagues** with **sub-second latency**.
@@ -51,13 +58,6 @@ I craft robust, real-time applications and enterprise-grade AI systems using mod
 - 📧 Automated report generation via **Groq API + Nodemailer**, cutting manual analysis time by **80%**.
 - 🎨 Designed a responsive UI with **Tailwind CSS** and client-side state persistence for multi-user access.
 > [View on GitHub](https://github.com/syedaftab-dev/credex)
-
-### 🩺 **SkinHealth AI** – AI Skin Diagnosis & Clinic Portal
-*Stack: React 19, FastAPI, PyTorch (timm), MongoDB, Tailwind CSS*
-- 🔬 Built a deep learning skin lesion classification platform with **PyTorch** and **FastAPI** for real-time diagnosis.
-- 🏥 Designed comprehensive portals for clients, doctors, and clinic administrators with **React 19**.
-- 📡 Developed high-throughput REST APIs handling asynchronous image processing and diagnostic records.
-> [View on GitHub](https://github.com/syedaftab-dev/Skin-health-AI)
 
 ### 🧵 **Threadly** – Full-Stack Social Feed Platform
 *Stack: Next.js 16, React 19, TypeScript, Prisma, Neon PostgreSQL*
